@@ -23,6 +23,8 @@ install-aranym () {
 
   cd /home/pi
   rm -r /home/pi/aranym-unofficial
+
+  reboot
 }
 
 # Restore Aranym original
@@ -31,6 +33,7 @@ restore-original () {
   mv start_std.original start_std.sh
   chmod +x start_std.sh
   rm /h/.system/aranym/aranym-unofficial-jit-fpu.cfg
+  reboot
 }
 
 # Main Menu
