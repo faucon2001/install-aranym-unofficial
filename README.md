@@ -1,5 +1,5 @@
 
-<h1>Install Aranym Unofficial on BeePi for Raspberry Pi5</h1>
+<h1>Install Aranym Unofficial on BeePi for Raspberry Pi 4 and 5</h1>
 
 This script installs Aranym Unofficial from Rob Mahlert ( <https://github.com/rmahlert/aranym-development> ) on BeePi for Raspberry Pi5.
 This new build finally brings JIT compiler to ARM64 Raspberry Pi OS with a performance gain of up to 4 times compared to the original one.
