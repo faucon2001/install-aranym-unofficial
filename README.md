@@ -24,7 +24,7 @@ Download and install BeePi for RPi5 : <https://sites.google.com/site/beebox68k/b
 
 ***Don't use the original RPi4 distribution, this build needs an ARM64 bit OS !***
 
-After complete BeePi installation and configuration, right click on the desktop and choose /Tools/Quit to host
+After complete BeePi installation and configuration, right click on the desktop and choose /Tools/Quit to host or ssh Beepi from another computer : `ssh pi@beepi.local`
 
 Log in the host and download the installer :   
 `wget https://github.com/faucon2001/install-aranym-unofficial/blob/main/install-aranym-unofficial.sh`
@@ -34,7 +34,5 @@ Make it executable : `chmod +x install-aranym-unofficial.sh`
 And run it : `sudo ./install-aranym-unofficial.sh`
 
 Follow screen instructions and after installation type : `reboot`
-
-In case of a problem you can log in BeePi with : `ssh pi@beepi.local`
 
 Report Aranym-unofficial issues to : <https://github.com/rmahlert/aranym-development/issues>
