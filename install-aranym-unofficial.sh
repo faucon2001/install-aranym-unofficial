@@ -11,6 +11,6 @@ mv start_std.sh start_std.bak
 wget start_std.sh
 
 cd /h/.system/aranym
-wget aranym-jit-fpu.cfg
+wget https://github.com/faucon2001/install-aranym-unofficial/blob/main/aranym-unofficial-jit-fpu.cfg
 
 exit 0
