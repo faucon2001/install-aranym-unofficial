@@ -7,7 +7,10 @@ wget https://github.com/rmahlert/aranym-development/releases/download/v1.2.0-uno
 dpkg -i aranym-1.2.0-unofficial-beta3-rpi-arm64.deb
 
 cd /h/.system
-mv start_std.sh start_std.bak
+if [ ! -f /h/.system/start_std.bak ]; then
+  mv start_std.sh start_std.bak
+fi
+
 wget https://github.com/faucon2001/install-aranym-unofficial/blob/main/start_std.sh
 chmod +x start_std.sh
 
