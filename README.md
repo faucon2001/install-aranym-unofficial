@@ -24,7 +24,9 @@ Download and install BeePi image for RPi5 : <https://sites.google.com/site/beebo
 
 ### ***Don't use the original RPi4 image, this build needs an ARM64 bit OS ! If you try to install Aranym-unofficial on the original RPi4 image, you won't be able to boot BeePi !***
 
-After complete BeePi installation and configuration, right click on the desktop and choose /Tools/Quit to host or ssh Beepi from another computer : `ssh pi@beepi.local`
+After complete BeePi installation and configuration, right click on the desktop and choose /Tools/Quit to host or ssh Beepi from another computer :   
+###
+        ssh pi@beepi.local
 
 Log in the host and download the installer :   
 ###
