@@ -27,10 +27,10 @@ Download and install BeePi image for RPi5 : <https://sites.google.com/site/beebo
 After complete BeePi installation and configuration, right click on the desktop and choose /Tools/Quit to host or ssh Beepi from another computer : `ssh pi@beepi.local`
 
 Log in the host and download the installer :   
-`git clone `
+`git clone https://github.com/faucon2001/install-aranym-unofficial.git `
 
 Make it executable : 
-`cd install-zranym-unofficial`
+`cd install-aranym-unofficial`
 `chmod +x *.sh`
 
 And run it : `sudo ./install-aranym-unofficial.sh`
