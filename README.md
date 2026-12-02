@@ -28,11 +28,11 @@ After complete BeePi installation and configuration, right click on the desktop 
 
 Log in the host and download the installer :   
 ###
-    `git clone https://github.com/faucon2001/install-aranym-unofficial.git`
+    git clone https://github.com/faucon2001/install-aranym-unofficial.git
 
 And run it :   
 ###
-    `cd install-aranym-unofficial && chmod +x *.sh && sudo ./install-aranym-unofficial.sh`
+    cd install-aranym-unofficial && chmod +x *.sh && sudo ./install-aranym-unofficial.sh
 
 Follow screen instructions. After installation BeePi will reboot.
 
