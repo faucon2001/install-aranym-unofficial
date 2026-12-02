@@ -3,7 +3,7 @@
 
 # Install Aranym Unofficial
 install-aranym () {
-
+  clear
   wget https://github.com/rmahlert/aranym-development/releases/download/v1.2.0-unofficial-beta3/aranym-1.2.0-unofficial-beta3-rpi-arm64.deb
   dpkg -i aranym-1.2.0-unofficial-beta3-rpi-arm64.deb
   rm aranym-1.2.0-unofficial-beta3-rpi-arm64.deb
@@ -21,7 +21,7 @@ install-aranym () {
 
 # Restore Aranym original
 restore-original () {
-
+  clear
   if [ -f /h/.system/start_std.original ]; then
     cp /h/.system/start_std.sh /h/.system/start_std.aranym-unofficial
     cp /h/.system/start_std.original /h/.system/start_std.sh
